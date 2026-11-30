@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <tilte>INNOVEX TECHNOLOGIES | HOME</tilte>
+        <link rel="stylesheet" href="style.css">
+
+        </head>
+        <body>
+
+            <!--HEADER SECTION-->
+            <header>
+
+                <h1 class="welcome-heading">
+                    welcome to INNOVEX TECHNOLOGIES</h1>
+
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact Us</a> 
+                </nav>
+
+                <button onclick="toggleTheme()" id="theme-toggle">Dark Mode</button>
+
+                </header>
+                <main>
+
+                <!--HERO SECTION-->
+                <section class="welcome-section">
+
+                    <h1>Welcome to INNOVEX TECHNOLOGIES</h1>
+
+                    <P>We provide innovative technology solutions
+                        to help businesses grow and succeed.
+                    </P>
+
+                    <div class="welcome-image">
+                        <img src="images/technology.png"
+                        alt="Technology equipment and computers"
+                        class="technology-image">
+                    </div>
+                    <a href="services.html" class="service-button">Explore Our Services</a>
+                    <button onclick="showMessage()">Welcome</button>
+                    <button onclick="showDateTime()">Show Date and Time</button>
+                    <p id="date-time"></p>
+                    </section>
+
+                    <section class="video-section">
+                        <h2>Our Technology Video</h2>
+
+                        <video controls width="600">
+                            <source src="videos/technology.mp4" type="video/mp4">
+
+                        </video>
+                    </section>
+
+                    <!--SERVICES SECTION-->
+                    <section id="sevices" class="services-section">
+
+                        <h2>Our Services</h2>
+
+                        <div class="service-card">.
+                            <h3>Web Development</h3>
+                            <p>We create modern and responsive websites.</p>
+                            
+                            <button onclick="showServiceMessage()">Learn More</button>
+                        </div>
+                        </section>
+
+                        <div class="service-card">
+                            <h3>Computer Maintainance</h3>
+                            <p>We provide computer repair and maintainance services.</p>
+                            <button onclick="showServiceMessage()">Learn More</button>
+                        </div>
+
+                        <div class="service-card">
+                            <h3>Networking Solutions</h3>
+                            <p>We provide reliable networking solutions.</p>
+                            <button onclick="showServiceMessage()">Learn More</button>
+                        </div>
+                    </section>
+
+                    <section class="image-section">
+                        <h2>Technology in Action</h2>
+
+                        <img src="images/technology.png" alt="Technology equipment and computers"
+                        class="technology-image">
+                    </section>
+                    </main>
+
+                    <!--FOOTER SECTION-->
+                    <footer>
+
+                        <p>INNOVEX TECHNOLOGIES</p>
+
+                        <P>Building Tomorrow Through Technology.</P>
+
+                        <p>Copyright &copy; 2026 INNOVEX TECHNOLOGIES.
+                            All Right Reserved.
+                        </p>
+                    </footer>
+
+                    <button id="back-to-top" onclick="scrollToTop()">Back to Top</button>
+
+                    <script src="script.js"></script>
+
+            </body>
+            </html>
